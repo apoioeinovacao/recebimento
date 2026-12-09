@@ -388,3 +388,69 @@ table.grid input:focus { outline: 2px solid var(--gold); outline-offset: -2px; b
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+/* ===========================================================================
+ * 9. Enfeite de fim de ano - Papai Noel
+ * ---------------------------------------------------------------------------
+ * Decoracao temporaria, so visual. Nada aqui mexe em dado, regra ou tela.
+ *
+ * Nas telas do painel ele entra como um item do proprio cabecalho: no
+ * computador, no vao entre o nome do painel e o relogio; no celular, no
+ * espaco vazio a direita do relogio. Entrar no fluxo (e nao flutuar por
+ * cima) e de proposito: quem decide o espaco dele e o navegador, entao ele
+ * nao tem como cobrir titulo, matricula, botao ou relogio em largura
+ * nenhuma de tela, nem quando o texto do cabecalho cresce.
+ *
+ * Na tela de login ele fica embaixo, no canto, longe do formulario.
+ *
+ * A arte vai embutida em base64 de proposito: a mudanca fica em um arquivo
+ * so, sem depender de subir imagem nova para o servidor.
+ *
+ * Para tirar do ar: apague deste comentario ate o fim do arquivo.
+ * ======================================================================== */
+
+:root { --noel: url("data:image/png;base64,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"); }
+
+/* O relogio passa a ser item seguinte do cabecalho para o enfeite ocupar o
+   vao entre ele e o nome do painel. No computador o tamanho foi escolhido
+   para o cabecalho continuar com a mesma altura de hoje. */
+.clock { order: 1; }
+
+.topbar::after {
+  content: "";
+  order: 0;
+  flex: 0 0 auto;
+  align-self: flex-end;
+  width: calc(2.2cm * .87);
+  height: 2.2cm;
+  background: var(--noel) center bottom / contain no-repeat;
+  pointer-events: none;
+}
+
+/* Tela de login: canto de baixo, no tamanho pedido. */
+#login:not([hidden])::after {
+  content: "";
+  position: fixed;
+  right: 12px;
+  bottom: 0;
+  width: calc(5cm * .87);
+  height: 5cm;
+  background: var(--noel) right bottom / contain no-repeat;
+  pointer-events: none;
+  z-index: 91;
+}
+
+/* No celular o relogio quebra para a linha de baixo e fica a esquerda. O
+   enfeite vai depois dele (order: 2), para o relogio continuar exatamente
+   onde esta hoje, e ocupa o vazio que sobra a direita. */
+@media (max-width: 760px) {
+  .topbar::after {
+    order: 2;
+    width: calc(1.5cm * .87);
+    height: 1.5cm;
+  }
+  #login:not([hidden])::after {
+    right: 8px;
+    width: calc(3cm * .87);
+    height: 3cm;
+  }
+}
