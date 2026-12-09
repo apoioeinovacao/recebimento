@@ -2,7 +2,7 @@
  * ARQUIVO GERADO — não edite à mão.
  * Origem: .env
  * Gerado: 2026-09-28T17:20:34.313Z
- * Build:  f23b2826542b
+ * Build:  072ad760105d
  *
  * Para mudar qualquer valor daqui, edite o .env e rode:
  *     node scripts/gerar-config.mjs
@@ -48,6 +48,6 @@
     "INTERVALO_SYNC": 15000,
     "INTERVALO_RELOGIO": 30000,
     "SESSAO_HORAS": 12,
-    "BUILD": "f23b2826542b"
+    "BUILD": "072ad760105d"
   });
 })(typeof self !== 'undefined' ? self : globalThis);
